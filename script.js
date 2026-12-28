@@ -129,7 +129,7 @@ const typeTarget = document.getElementById("type-target");
 if (typeTarget) {
   const texts = [
     "Software Engineer",
-    "Full-Stack .NET Developer",
+    "Junior Full-Stack .NET Developer",
     "ASP.NET Core & SQL Server",
     "Scalable API Architect",
     "React Learner"
@@ -419,52 +419,6 @@ document.querySelectorAll(".box").forEach((card) => {
     card.style.transform = "";
   });
 });
-
-(function initCvModal() {
-  const CV_URL = "CV/Mostafa-Mahmoud-Resume.pdf";
-  const modal = document.getElementById("cvModal");
-  const closeBtn = document.getElementById("closeCvModal");
-  const backdrop = document.getElementById("cvModalBackdrop");
-  const frame = document.getElementById("cvFrame");
-
-  // Links/buttons موجودة في الـ HTML
-  const navViewCv = document.getElementById("navViewCv");
-  const sidebarViewCv = document.getElementById("sidebarViewCv");
-  const openBtns = [navViewCv, sidebarViewCv].filter(Boolean);
-
-  if (!modal || openBtns.length === 0) return;
-
-  let lastFocus = null;
-
-  function openCvModal(e) {
-    // يمنع التنقّل إلى href="#"
-    if (e) e.preventDefault();
-
-    lastFocus = document.activeElement;
-    modal.hidden = false;
-
-    // افتح الـ PDF داخل الـ iframe
-    if (frame) frame.src = CV_URL;
-
-    // Lock scroll
-    document.documentElement.style.overflow = "hidden";
-  }
-
-  function closeCvModal() {
-    modal.hidden = true;
-    document.documentElement.style.overflow = "";
-    if (frame) frame.src = "about:blank";
-    lastFocus?.focus?.();
-  }
-
-  openBtns.forEach((btn) => btn.addEventListener("click", openCvModal));
-  closeBtn?.addEventListener("click", closeCvModal);
-  backdrop?.addEventListener("click", closeCvModal);
-
-  window.addEventListener("keydown", (ev) => {
-    if (ev.key === "Escape" && !modal.hidden) closeCvModal();
-  });
-})();
 
 (function initPageLoader() {
   const loader = document.getElementById("pageLoader");

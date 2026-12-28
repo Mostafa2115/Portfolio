@@ -23,7 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=3.6" />
+    <link rel="stylesheet" href="style.css?v=3.7" />
     <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
   </head>
   <body id="top" data-theme="dark" class="is-loading">
@@ -141,11 +141,12 @@
       <a href="#about-me">About</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
+      <a href="#references">References</a>
       <a href="#certificates">Certificates</a>
       <a href="#projects">Projects</a>
       <a href="#services">Services</a>
       <a href="#contact">Contact</a>
-      <a href="#" id="sidebarViewCv" class="sidebar-view-cv">View CV</a>
+      <a href="CV/Mostafa-Mahmoud-CV.pdf" class="sidebar-view-cv" target="_blank" rel="noopener noreferrer">View CV</a>
     </div>
     <div class="nav-backdrop" id="navBackdrop" hidden></div>
 
@@ -169,13 +170,14 @@
         <li><a href="#about-me" data-nav>About</a></li>
         <li><a href="#experience" data-nav>Experience</a></li>
         <li><a href="#skills" data-nav>Skills</a></li>
+        <li><a href="#references" data-nav>References</a></li>
         <li><a href="#certificates" data-nav>Certificates</a></li>
         <li><a href="#projects" data-nav>Projects</a></li>
         <li><a href="#services" data-nav>Services</a></li>
         <li><a href="#contact" data-nav>Contact</a></li>
       </ul>
       <div class="nav-actions">
-        <a href="#" id="navViewCv" class="nav-view-cv" aria-label="View CV">
+        <a href="CV/Mostafa-Mahmoud-CV.pdf" id="navViewCv" class="nav-view-cv" aria-label="View CV" target="_blank" rel="noopener noreferrer">
           View CV
         </a>
         <button
@@ -243,21 +245,13 @@
               >
                 <iconify-icon icon="simple-icons:instagram"></iconify-icon>
               </a>
-              <a
-                href="https://codeforces.com/profile/Mostafa3X"
-                aria-label="Codeforces"
-                target="_blank"
-                rel="noopener"
-              >
-                <iconify-icon icon="simple-icons:codeforces"></iconify-icon>
-              </a>
             </div>
 
             <div class="hero-buttons">
               <a
-                href="CV/Mostafa-Mahmoud-Resume.pdf"
+                href="CV/Mostafa-Mahmoud-CV.pdf"
                 class="btn btn-outline"
-                download="Mostafa-Mahmoud-Resume.pdf"
+                download="Mostafa-Mahmoud-CV.pdf"
                 >Download CV</a
               >
               <a href="#contact" class="btn btn-primary">Get In Touch</a>
@@ -671,9 +665,77 @@
         </div>
       </section>
 
-      <section id="certificates" class="certificates section">
+      <section id="references" class="references section">
         <div class="section-header">
           <span class="section-num">04</span>
+          <h2>Technical References</h2>
+        </div>
+        <p class="references-intro">
+          In-depth, practical guides written in Egyptian Arabic, with clear
+          explanations, code examples, and structured learning paths.
+        </p>
+        <div class="references-grid">
+          <article class="reference-card card">
+            <div class="reference-card__topline">
+              <span class="reference-card__icon" aria-hidden="true">
+                <iconify-icon icon="solar:server-square-linear"></iconify-icon>
+              </span>
+              <span class="reference-card__index">GUIDE 01</span>
+            </div>
+            <p class="reference-card__eyebrow">Backend engineering</p>
+            <h3>Backend .NET Reference</h3>
+            <p class="reference-card__description">
+              A complete path from C# fundamentals to ASP.NET Core and advanced
+              backend architecture.
+            </p>
+            <div class="reference-card__stats">
+              <span><strong>14</strong> parts</span>
+              <span><strong>487</strong> topics</span>
+              <span><strong>251</strong> code examples</span>
+            </div>
+            <div class="reference-card__tags" aria-label="Topics">
+              <span>C#</span><span>ASP.NET Core</span><span>EF Core</span>
+              <span>Clean Architecture</span><span>CQRS</span>
+            </div>
+            <a class="reference-card__link" href="references/backend-dotnet.html" target="_blank" rel="noopener noreferrer">
+              Open Backend reference
+              <iconify-icon icon="solar:arrow-up-right-linear" aria-hidden="true"></iconify-icon>
+            </a>
+          </article>
+
+          <article class="reference-card reference-card--react card">
+            <div class="reference-card__topline">
+              <span class="reference-card__icon" aria-hidden="true">
+                <iconify-icon icon="solar:code-square-linear"></iconify-icon>
+              </span>
+              <span class="reference-card__index">GUIDE 02</span>
+            </div>
+            <p class="reference-card__eyebrow">Frontend engineering</p>
+            <h3>React Frontend Reference</h3>
+            <p class="reference-card__description">
+              Learn React from the basics through complete interfaces and
+              integration with ASP.NET Core.
+            </p>
+            <div class="reference-card__stats">
+              <span><strong>22</strong> parts</span>
+              <span><strong>226</strong> topics</span>
+              <span><strong>337</strong> code examples</span>
+            </div>
+            <div class="reference-card__tags" aria-label="Topics">
+              <span>React 19</span><span>Vite</span><span>Hooks</span>
+              <span>React Router</span><span>Redux Toolkit</span>
+            </div>
+            <a class="reference-card__link" href="references/react.html" target="_blank" rel="noopener noreferrer">
+              Open React reference
+              <iconify-icon icon="solar:arrow-up-right-linear" aria-hidden="true"></iconify-icon>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificates" class="certificates section">
+        <div class="section-header">
+          <span class="section-num">05</span>
           <h2>Certificates</h2>
         </div>
 
@@ -1616,8 +1678,64 @@
         <div class="boxes">
           <article class="box card project-card">
             <div class="box-header">
-              <h4>Matamak</h4>
+              <h4>Shefra Fadaa — Vigenère Secret Lab</h4>
               <span class="box-num">01</span>
+            </div>
+            <img
+              src="images/shefra-fadaa-preview.png"
+              alt="Screenshot of the Shefra Fadaa Vigenère cipher lab interface"
+              class="proj-image"
+            />
+            <p class="proj-description">
+              An interactive Arabic web experience that teaches the Vigenère
+              cipher through encryption, decryption, and a character-by-character
+              walkthrough. Includes a live Python-powered cipher lab.
+            </p>
+            <ul class="tag-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+              <li>Vigenère Cipher</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mostafa2115/Shefra-Fadaa" class="box-link" target="_blank" rel="noopener noreferrer">
+                View Source
+                <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+              </a>
+              <a href="https://shefra-fadaa.vercel.app" class="box-link" target="_blank" rel="noopener noreferrer">
+                Live Demo
+                <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+              </a>
+            </div>
+          </article>
+
+          <article class="box card project-card">
+            <div class="box-header">
+              <h4>Stylo API</h4>
+              <span class="box-num">02</span>
+            </div>
+            <img
+              src="images/stylo-api-architecture.svg"
+              alt="Illustration of Stylo API clean architecture and e-commerce backend services"
+              class="proj-image"
+            />
+            <p class="proj-description">
+              A secure, scalable REST API for a fashion e-commerce platform.
+              Covers identity, catalog, cart, checkout, orders, reviews, and
+              admin analytics with Clean Architecture.
+            </p>
+            <ul class="tag-list">
+              <li>ASP.NET Core 10</li><li>Clean Architecture</li><li>SQL Server</li>
+              <li>Redis</li><li>JWT &amp; Identity</li><li>Cloudinary</li>
+            </ul>
+            <a href="https://github.com/Mostafa2115/Stylo-API" class="box-link" target="_blank" rel="noopener noreferrer">
+              View Source
+              <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+            </a>
+          </article>
+
+          <article class="box card project-card">
+            <div class="box-header">
+              <h4>Matamak</h4>
+              <span class="box-num">03</span>
             </div>
             <img
               src="images/matamak.png"
@@ -1651,7 +1769,7 @@
           <article class="box card project-card">
             <div class="box-header">
               <h4>Personal Portfolio</h4>
-              <span class="box-num">02</span>
+              <span class="box-num">04</span>
             </div>
             <img
               src="images/proj3.png"
@@ -1694,7 +1812,7 @@
           <article class="box card project-card">
             <div class="box-header">
               <h4>TASWOQ</h4>
-              <span class="box-num">03</span>
+              <span class="box-num">05</span>
             </div>
             <img
               src="images/taswoq.png"
@@ -1726,7 +1844,7 @@
           <article class="box card project-card">
             <div class="box-header">
               <h4>Taxi Trip Price Prediction</h4>
-              <span class="box-num">04</span>
+              <span class="box-num">06</span>
             </div>
             <img
               src="images/taxi.png"
@@ -1759,7 +1877,7 @@
           <article class="box card project-card">
             <div class="box-header">
               <h4>Balloon Game</h4>
-              <span class="box-num">05</span>
+              <span class="box-num">07</span>
             </div>
             <img src="images/proj2.png" alt="Balloon Game" class="proj-image" />
             <p class="proj-description">
@@ -1798,7 +1916,7 @@
       </section>
       <section id="services" class="services section">
         <div class="section-header">
-          <span class="section-num">05</span>
+          <span class="section-num">07</span>
           <h2>Services</h2>
         </div>
         <div class="services-container">
@@ -1975,7 +2093,6 @@
               <li>Entity Framework Core</li>
               <li>Query Tuning</li>
               <li>Database Design</li>
-              <li>Refactoring</li>
             </ul>
           </article>
 
@@ -2181,45 +2298,6 @@
               style="max-width: 100%; max-height: 100%; object-fit: contain"
             />
           </div>
-        </div>
-      </div>
-    </div>
-
-    <div
-      id="cvModal"
-      class="cv-modal"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="cvModalTitle"
-      hidden
-    >
-      <div
-        class="cv-modal__backdrop"
-        id="cvModalBackdrop"
-        aria-hidden="true"
-      ></div>
-      <div class="cv-modal__panel card">
-        <div class="cv-modal__header">
-          <h3 id="cvModalTitle">Resume</h3>
-          <div class="cv-modal__actions">
-            <button
-              type="button"
-              class="cv-modal__close"
-              id="closeCvModal"
-              aria-label="Close resume"
-            >
-              &times;
-            </button>
-          </div>
-        </div>
-        <div class="cv-modal__body">
-          <iframe
-            id="cvFrame"
-            class="cv-modal__iframe"
-            title="Mostafa Mahmoud — Resume"
-            src="about:blank"
-            loading="lazy"
-          ></iframe>
         </div>
       </div>
     </div>
