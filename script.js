@@ -129,7 +129,7 @@ const typeTarget = document.getElementById("type-target");
 if (typeTarget) {
   const texts = [
     "Software Engineer",
-    "Junior Full-Stack .NET Developer",
+    "Full-Stack .NET Developer",
     "ASP.NET Core & SQL Server",
     "Scalable API Architect",
     "React Learner"
