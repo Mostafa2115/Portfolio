@@ -249,11 +249,11 @@ footer .sig{color:var(--muted)}
   <div class="chips"><span class="chip">من الصفر للاحتراف</span><span class="chip">C# • ASP.NET Core • EF Core</span><span class="chip">Clean Architecture • CQRS • gRPC</span><span class="chip">بالعامية المصرية</span></div>
   <div class="stats">
     <div class="stat"><b>14</b><span>جزء رئيسي</span></div>
-    <div class="stat"><b>487</b><span>موضوع وقسم</span></div>
+    <div class="stat"><b>490</b><span>موضوع وقسم</span></div>
     <div class="stat"><b>251</b><span>مثال كود جاهز للنسخ</span></div>
-    <div class="stat"><b>293</b><span>دقيقة قراءة تقريبًا</span></div>
+    <div class="stat"><b>298</b><span>دقيقة قراءة تقريبًا</span></div>
   </div>
-  <div class="updated">آخر تحديث للمحتوى: 25/12/2026 • اضغط <b>/</b> للبحث في المحتويات</div>
+  <div class="updated">آخر تحديث للمحتوى: 29/12/2026 • اضغط <b>/</b> للبحث في المحتويات</div>
 </header>
 <button class="menu-btn">☰ المحتويات</button>
 <div class="layout">
@@ -394,8 +394,11 @@ footer .sig{color:var(--muted)}
 <a class="toc-sub" href="#sec-463">13.9 تحديث 15 ديسمبر 2026 — IDecisionClient و Aspire Entra ID</a>
 <a class="toc-sub" href="#sec-466">13.10 أمان الـ AI Agents — بروتوكول ADAP وصلاحيات التفويض</a>
 <a class="toc-sub" href="#sec-471">13.11 تحديث 17 ديسمبر 2026 — الـ AI Stack في .NET 11 كبرت عن الـ Chat</a>
-<a class="toc-sub" href="#sec-480">الملحق: Angular و TypeScript و JavaScript — للقراءة فقط ⚠️</a>
-<a class="toc-sub" href="#sec-503">الخلاصة: الصورة الكاملة في دماغك</a>
+<a class="toc-sub" href="#sec-479">13.12 ملحوظة خطة AI Engineering — The .NET Insider Wrapped 2026</a>
+<a class="toc-sub" href="#sec-480">13.13 بنك أسئلة EF Core للمقابلات — 50 سؤال</a>
+<a class="toc-sub" href="#sec-481">13.14 مبادئ التصميم — Design Principles عمليًا بـ C</a>
+<a class="toc-sub" href="#sec-483">الملحق: Angular و TypeScript و JavaScript — للقراءة فقط ⚠️</a>
+<a class="toc-sub" href="#sec-506">الخلاصة: الصورة الكاملة في دماغك</a>
     </nav>
     <div class="side-tools">
       <div class="row"><span>حجم الخط</span>
@@ -8401,8 +8404,44 @@ User
 <p>الخلاصة العملية: متاخدش الـ Stack كله. Feature واحدة جوه API موجودة؟ <code>IChatClient</code> Stable وكفاية. عندك Documents وعايز RAG؟ Extraction + Ingestion + VectorData على PostgreSQL. Agent بينفّذ Actions حساسة؟ الـ Approvals قبل أي حاجة. والباقي Experimental — اتعلمه في Lab، وادخله Production وانت عارف إنه ممكن يتغير.</p>
 <p>المصدر الرسمي: <a href="https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/">What's new for AI in .NET 11</a> (17 ديسمبر 2026)</p>
 <hr />
-<h3 id="sec-479">✅ Checklist — Part 13</h3>
+<h2 id="sec-479">13.12 ملحوظة خطة AI Engineering — The .NET Insider Wrapped 2026</h2>
+<p>في عدد Wrapped 2026 من The .NET Insider (28 ديسمبر 2026)، 3 من أكتر 5 مقالات اتضغط عليها طول السنة كانوا عن الـ AI في .NET:</p>
 <ul>
+<li><strong>10 MCP servers</strong> — خوادم Model Context Protocol جاهزة تربط الـ Agent بأدوات وبيانات حقيقية.</li>
+<li><strong>Extend your coding agent with .NET Skills</strong> — توسيع Coding Agent بمهارات .NET.</li>
+<li><strong>Generative AI with LLMs in .NET and C#</strong> — بناء تطبيقات GenAI بـ C#.</li>
+</ul>
+<p>المعنى العملي لخطة التعلم: اتجاه AI Engineering بعد .NET مش موضة جانبية، ده تركيز مجتمع .NET نفسه. بس الترتيب مهم: الـ MCP مكانه مرحلة الـ Agents وTools بعد ما الأساسيات تستقر (Chat، Streaming، Structured Output، Embeddings، وبعدها RAG)، مش نقطة البداية. البداية الصح Lab صغير بـ <code>IChatClient</code>، وبعدين تبني فوقه.</p>
+<p>المصدر: <a href="https://dotnet.news/p/the-net-insider-wrapped-2026">The .NET Insider Wrapped 2026</a> (28 ديسمبر 2026)</p>
+<hr />
+<h2 id="sec-480">13.13 بنك أسئلة EF Core للمقابلات — 50 سؤال</h2>
+<p>قائمة مراجعة سريعة قبل أي Interview، متقسمة 7 محاور. الطريقة الصح: جاوب كل سؤال بصوت عالي كأنك في المقابلة، وعلّم على اللي وقفت فيه — ده خطة مذاكرتك. ولكل مفهوم جهّز مثال حقيقي من مشاريعك، وشوف الـ SQL اللي EF بيولّده.</p>
+<ul>
+<li><strong>Fundamentals (1–8):</strong> إيه EF وORM، مكونات EF، EF Core vs EF6، مزايا وعيوب ORM vs ADO.NET، DbContext vs DbSet، Code First vs Database First، Scaffolding، تسجيل DbContext في DI والـ Lifetime الافتراضي.</li>
+<li><strong>Modeling &amp; Configuration (9–18):</strong> Conventions، Data Annotations vs Fluent API، OnModelCreating وIEntityTypeConfiguration، Primary/Composite Key، Navigation Properties، العلاقات 1-1 و1-M وM-M، Cascade Delete وOnDelete، Complex/Owned Types، Shadow Properties وValue Converters، HasIndex والـ Unique Indexes.</li>
+<li><strong>Migrations (19–22):</strong> هدف الـ Migrations، أوامر add/update/remove، تطبيقها بأمان في Production (SQL scripts وidempotent scripts وbundles)، Seeding بـ HasData.</li>
+<li><strong>Querying &amp; Loading (23–33):</strong> ترجمة LINQ لـ SQL، Where/Select وأهمية Projection، Find vs FirstOrDefault vs SingleOrDefault، Lazy/Eager/Explicit Loading، Include/ThenInclude، مشكلة N+1 وحلها، Cartesian Explosion وAsSplitQuery، IQueryable vs IEnumerable، Raw SQL بأمان من غير SQL Injection، Global Query Filters (Soft Delete)، رؤية الـ SQL المتولد.</li>
+<li><strong>Change Tracking &amp; Saving (34–41):</strong> إزاي Change Tracking بيشتغل، Entity States، AsNoTracking وAsNoTrackingWithIdentityResolution، Add vs Attach vs Update، SaveChanges والـ Transaction، ExecuteUpdate/ExecuteDelete، تحديث Disconnected Entity من Web API، ليه Async Methods.</li>
+<li><strong>Transactions &amp; Concurrency (42–45):</strong> Transactions بـ SaveChanges وBeginTransaction وTransactionScope، Optimistic Concurrency وRowVersion، التعامل مع DbUpdateConcurrencyException، ليه DbContext مش Thread-Safe.</li>
+<li><strong>Performance &amp; Architecture (46–50):</strong> تحسين أداء EF Core بخمس تقنيات على الأقل، Compiled Queries وDbContext Pooling، هل محتاج Repository/Unit of Work فوق EF، اختبار كود EF (InMemory vs SQLite vs Real DB)، إمتى تختار Dapper أو ADO.NET.</li>
+</ul>
+<hr />
+<h2 id="sec-481">13.14 مبادئ التصميم — Design Principles عمليًا بـ C</h2>
+<p>ملخص دليل Design Principles (إعداد Abdelrahman Mohammed). الفكرة الأساسية: المبادئ دي قواعد إرشادية لتحسين التصميم، مش قوانين إجبارية، وهدفها كود سهل الصيانة والتوسع من غير تعقيد زائد.</p>
+<p><strong>علامات التصميم السيئ:</strong> Rigidity (أبسط تعديل يجر تعديلات في عشرات الكلاسات)، Fragility (تعديل في مكان يكسر مكان بعيد)، Immobility (صعب تعيد استخدام جزء في مشروع تاني). الفرق الجوهري: Design Principles توجه تفكيرك أثناء كتابة الكود، وDesign Patterns حلول جاهزة لمشاكل متكررة (Strategy، Factory، Singleton، Observer).</p>
+<ul>
+<li><strong>Encapsulate What Varies:</strong> اعزل الجزء اللي بيتغير باستمرار عن الجزء الثابت، وحطه في مكان مستقل واضح. مثال البيتزا: منطق إنشاء النوع المتغير انفصل في Factory/Constants عن خطوات التحضير الثابتة.</li>
+<li><strong>Favor Composition Over Inheritance:</strong> الوراثة علاقة IS-A صلبة بتتحدد وقت الـ Compile، والتركيب HAS-A مرن وقت الـ Runtime. مثال: Pizza فيها List<ITopping> وتضيف إضافات أثناء التشغيل بدل كلاس لكل تركيبة.</li>
+<li><strong>Program to an Interface + Loose Coupling:</strong> الكود الاحترافي Functional وMaintainable وRobust وReusable وExtensible وTestable، والعامل الحاسم درجة الـ Coupling. مثال الإشعارات: NotificationService يعتمد على INotificationMode بدل Email/Sms مباشرة، فإضافة WhatsApp ما تجبركش تعدّله. الـ Coupling مش أبيض وأسود، الهدف تقليل التشابك غير الضروري من غير Overhead.</li>
+<li><strong>SOLID:</strong> ‏SRP مسؤولية واحدة وسبب واحد للتغيير (افصل الإيميل عن منطق الحساب)، OCP مفتوح للتوسع مقفول للتعديل (كل نوع سؤال يطبع نفسه بدل switch)، LSP الابن يستبدل الأب من غير كسر (حساب الوديعة الثابتة ما يتجبرش على Withdraw ويرمي NotSupportedException)، ISP Interfaces صغيرة متخصصة بدل Fat Interface (مستحقات الموظفين متقسمة حسب الاحتياج الفعلي)، DIP الطرفين يعتمدوا على Abstractions مش على بعض.</li>
+<li><strong>DIP vs DI:</strong> ‏DIP مبدأ تصميم (اعتمد على Abstractions)، وDI تقنية تنفيذ (الـ Dependencies تيجي من بره بدل new جوه الكلاس)، وفوقهم IoC كمظلة عامة. أنواع DI: Constructor وهو الأفضل للخدمات الإلزامية، Property للاختيارية، Method لما الخدمة تتغير كل استدعاء.</li>
+<li><strong>KISS وYAGNI:</strong> ابدأ بالبساطة ونفّذ المطلوب حاليًا فقط، وما تبنيش Features أو Abstractions لسيناريو مستقبلي ما اتطلبش. مع نمو المشروع طبّق SOLID وComposition في الوقت المناسب — الأدوات دي لتحسين التصميم لا لتعقيده.</li>
+</ul>
+<p>المصدر: دليل Design Principles — Abdelrahman Mohammed (linkedin.com/in/abdelrahman-mohammed-dotnet)</p>
+<hr />
+<h3 id="sec-482">✅ Checklist — Part 13</h3>
+<ul>
+<li class="task"><span class="cb"></span> عارف ترتيب خطة AI Engineering: أساسيات LLM وRAG الأول، والـ MCP في مرحلة الـ Agents وTools (13.12)</li>
 <li class="task"><span class="cb"></span> عارف خريطة الـ AI Stack: إيه Stable (<code>IChatClient</code>، Tools، Approvals، Vector Data) وإيه Experimental (Routing/Failover، Document Extraction، Speech/Realtime) وازاي تفعّل الـ Experimental بـ <code>MEAI001</code></li>
 <li class="task"><span class="cb"></span> فاهم <code>RoutingChatClient</code> و <code>OrderedFailoverChatClient</code>، وإن الـ Failover بيحصل بس لو الفشل قبل أول Output</li>
 <li class="task"><span class="cb"></span> عارف Pipeline الـ RAG الرسمية (Extraction ثم Ingestion بـ Token Chunker ثم Vector Store) وإن Semantic Kernel Vector Connectors نقلت لـ <code>CommunityToolkit.VectorData.*</code></li>
@@ -8424,49 +8463,49 @@ User
 <li class="task"><span class="cb"></span> لو بتستخدم Agent Framework Workflows: الـ Allowed-Host List معرّفة في الكود، ومفيش اعتماد على MCP Session State بين الـ Calls</li>
 </ul>
 <hr />
-<h2 id="sec-480">الملحق: Angular و TypeScript و JavaScript — للقراءة فقط ⚠️</h2>
+<h2 id="sec-483">الملحق: Angular و TypeScript و JavaScript — للقراءة فقط ⚠️</h2>
 <blockquote>
 <p><strong>تنبيه صريح يتكتب فوق القسم ده في المرجع:</strong> المحتوى ده <strong>معرفة مرجعية بس</strong> — عشان تفهم شغل زمايلك في الـ Front-end (مثلًا الـ Angular dashboards اللي زميلك عملها في Matamak)، <strong>مش مهارة عندك</strong>. إنت متعرفش Angular ولا React، ومتقولش أبدًا في CV أو Interview إنك تعرفهم.</p>
 </blockquote>
-<h3 id="sec-481">Q184 — اشرح الـ JavaScript event loop</h3>
+<h3 id="sec-484">Q184 — اشرح الـ JavaScript event loop</h3>
 <ul>
 <li>الـ JavaScript شغالة على <strong>single thread</strong> — الـ call stack بينفذ الكود، والـ async operations (timers, fetch) بتروح للـ Web APIs، وبعدها الـ callback بيدخل queue.</li>
 <li>الـ event loop بياخد من الـ queue لما الـ stack يفضى. فيه <strong>microtask queue</strong> (Promises, <code>queueMicrotask</code>) أولويتها أعلى من الـ <strong>macrotask queue</strong> (<code>setTimeout</code>, events) — بعد كل task الـ microtasks كلها بتتفرغ الأول.</li>
 <li><strong>مثال:</strong> <code>console.log(1); setTimeout(() =&gt; console.log(2)); Promise.resolve().then(() =&gt; console.log(3)); console.log(4);</code> → الناتج <code>1, 4, 3, 2</code>.</li>
 <li><strong>الـ trap:</strong> الـ Promise بيتنفذ قبل الـ <code>setTimeout</code> حتى لو الـ timeout صفر — اللي بيتلخبط في الترتيب ده بيتكشف فورًا.</li>
 </ul>
-<h3 id="sec-482">Q185 — <code>var</code> vs <code>let</code> vs <code>const</code>؟ وإيه الـ hoisting والـ closure؟</h3>
+<h3 id="sec-485">Q185 — <code>var</code> vs <code>let</code> vs <code>const</code>؟ وإيه الـ hoisting والـ closure؟</h3>
 <ul>
 <li><code>var</code> هو <strong>function-scoped</strong> وبيتعمله hoisting بقيمة <code>undefined</code>، أما <code>let</code>/<code>const</code> فـ <strong>block-scoped</strong> وفيهم <strong>TDZ (Temporal Dead Zone)</strong> — مينفعش تستخدمهم قبل التعريف.</li>
 <li><code>const</code> مينفعش تعيد الـ assign بتاعه، بس الـ object نفسه ممكن يتعدل.</li>
 <li><strong>Closure:</strong> الدالة بتفتكر الـ variables من الـ scope اللي اتعرفت فيه حتى بعد ما الـ scope يخلص.</li>
 </ul>
-<h3 id="sec-483">Q186 — <code>==</code> vs <code>===</code>؟ <code>null</code> vs <code>undefined</code>؟ Promises vs <code>async/await</code>؟</h3>
+<h3 id="sec-486">Q186 — <code>==</code> vs <code>===</code>؟ <code>null</code> vs <code>undefined</code>؟ Promises vs <code>async/await</code>؟</h3>
 <ul>
 <li><code>===</code> مقارنة <strong>strict من غير type coercion</strong> — استخدمه دايمًا.</li>
 <li><code>undefined</code> = متعرفش قيمة، <code>null</code> = فايض بقصد (قيمة فاضية متعمدة).</li>
 <li>الـ <strong>Promise</strong> بيمثل قيمة هتتحل مستقبلًا (pending/fulfilled/rejected)، والـ <code>async/await</code> هو syntax أنضف فوقه.</li>
 <li><strong>Nuance:</strong> للتوازي استخدم <code>Promise.all</code>، ولو عايز كل النتايج حتى مع الفشل استخدم <code>allSettled</code>.</li>
 </ul>
-<h3 id="sec-484">Q187 — إيه أهم فوايد الـ TypeScript؟</h3>
+<h3 id="sec-487">Q187 — إيه أهم فوايد الـ TypeScript؟</h3>
 <ul>
 <li><strong>Static typing</strong> وقت الـ compile — بيمسك أخطاء بدري، وبيحسّن الـ IntelliSense والـ refactoring، والكود أوضح في المشاريع الكبيرة.</li>
 <li>أهم المفاهيم: interfaces، generics، union/intersection types، enums، utility types (<code>Partial</code>, <code>Pick</code>, <code>Omit</code>, <code>Record</code>).</li>
 <li><strong>Nuance:</strong> <code>unknown</code> أأمن من <code>any</code>، واستخدم الـ strict mode والـ type guards. الفرق بين <code>interface</code> و <code>type</code> سؤال بيتسأل كتير — اعرف إجابته.</li>
 </ul>
-<h3 id="sec-485">Q188 — إيه الـ architecture بتاع Angular؟ Components, modules, services, DI؟</h3>
+<h3 id="sec-488">Q188 — إيه الـ architecture بتاع Angular؟ Components, modules, services, DI؟</h3>
 <ul>
 <li>الـ <strong>Component</strong> (template + class + styles) هو لبنة الـ UI، والـ <strong>Service</strong> فيه الـ logic ومشاركة الـ data وبيتحقن بـ <strong>DI (hierarchical injector)</strong>.</li>
 <li>الـ <strong>NgModule</strong> كان بينظم الـ app، بس من <strong>Angular 14+</strong> فيه <strong>Standalone Components</strong> (من غير modules) وهو الافتراضي دلوقتي.</li>
 <li>كمان: <strong>Directives</strong> (structural و attribute)، <strong>Pipes</strong> (تحويل العرض)، <strong>Routing</strong>، <strong>Guards</strong>.</li>
 </ul>
-<h3 id="sec-486">Q189 — اشرح الـ change detection والـ OnPush</h3>
+<h3 id="sec-489">Q189 — اشرح الـ change detection والـ OnPush</h3>
 <ul>
 <li>الـ Angular بيفحص الـ bindings عشان يحدّث الـ DOM، و <strong>Zone.js</strong> بتدير ده (بيكتشف الـ async events).</li>
 <li>الـ <strong>Default</strong> بيفحص الـ component tree كله، أما <strong><code>ChangeDetectionStrategy.OnPush</code></strong> بيفحص الـ component بس لما: الـ input reference يتغير، أو event جوه الـ component، أو async pipe / signal، أو <code>markForCheck()</code>.</li>
 <li><strong>Nuance:</strong> الـ OnPush بيحسّن الأداء كتير مع <strong>immutable data</strong>، والحديث في Angular مع الـ <strong>Signals</strong> وزونلس mode (جديد/experimental).</li>
 </ul>
-<h3 id="sec-487">Q190 — إيه الـ Angular Signals؟</h3>
+<h3 id="sec-490">Q190 — إيه الـ Angular Signals؟</h3>
 <ul>
 <li>نظام <strong>reactivity</strong> أبسط وأدق من الـ RxJS للـ state: <code>signal()</code> و <code>computed()</code> و <code>effect()</code>.</li>
 <li>الـ Angular بيعرف بالظبط أنهي components اتأثرت فيحدّث الأجزاء دي بس (<strong>fine-grained</strong>).</li>
@@ -8477,38 +8516,38 @@ User
 <span class="nx">inc</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">count</span><span class="p">.</span><span class="nx">update</span><span class="p">(</span><span class="nx">c</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">c</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div></figure>
 
-<h3 id="sec-488">Q191 — اشرح الـ lifecycle hooks</h3>
+<h3 id="sec-491">Q191 — اشرح الـ lifecycle hooks</h3>
 <ul>
 <li><code>ngOnChanges</code> (الـ inputs اتغيرت) ← <code>ngOnInit</code> (بعد أول inputs — مكان الـ init logic) ← <code>ngDoCheck</code> ← <code>ngAfterContentInit</code> ← <code>ngAfterViewInit</code> (الـ view جاهز، والـ <code>@ViewChild</code> متاح) ← <code>ngOnDestroy</code> (cleanup: unsubscribe).</li>
 <li><strong>Trap:</strong> الـ <strong>constructor بس للـ DI</strong> — متحطش فيه logic، الـ init مكانه <code>ngOnInit</code>.</li>
 </ul>
-<h3 id="sec-489">Q192 — إيه الـ RxJS؟ Observable vs Promise؟ واشرح <code>switchMap</code> و <code>mergeMap</code> و <code>concatMap</code> و <code>exhaustMap</code></h3>
+<h3 id="sec-492">Q192 — إيه الـ RxJS؟ Observable vs Promise؟ واشرح <code>switchMap</code> و <code>mergeMap</code> و <code>concatMap</code> و <code>exhaustMap</code></h3>
 <ul>
 <li>الـ <strong>Observable</strong>: stream من 0..n قيم، <strong>lazy</strong>، وقابل للـ cancel (unsubscribe). الـ <strong>Promise</strong>: قيمة واحدة، <strong>eager</strong>، ومش قابل للـ cancel.</li>
 <li><code>switchMap</code>: يلغي الـ inner السابق ويبدأ الجديد (البحث / typeahead). <code>mergeMap</code>: بالتوازي من غير ترتيب. <code>concatMap</code>: بالترتيب واحد ورا التاني. <code>exhaustMap</code>: يتجاهل الجديد طول ما الحالي شغال (زر Submit — منع الـ double-click).</li>
 <li>كمان: <code>debounceTime</code>, <code>distinctUntilChanged</code>, <code>combineLatest</code>, <code>forkJoin</code>, <code>catchError</code>, <code>takeUntilDestroyed</code>.</li>
 </ul>
-<h3 id="sec-490">Q193 — إزاي تتجنب الـ memory leaks مع الـ subscriptions؟</h3>
+<h3 id="sec-493">Q193 — إزاي تتجنب الـ memory leaks مع الـ subscriptions؟</h3>
 <ul>
 <li>استخدم الـ <strong>async pipe</strong> (بيعمل unsubscribe تلقائي)، أو <code>takeUntilDestroyed()</code> (Angular 16+)، أو <code>takeUntil(destroy$)</code>، أو <code>Subscription.unsubscribe()</code> في <code>ngOnDestroy</code>.</li>
 <li><strong>Nuance:</strong> الـ HTTP observables بتكمل لوحدها فمش محتاجة unsubscribe — المشكلة في الـ long-lived streams.</li>
 </ul>
-<h3 id="sec-491">Q194 — Subject vs BehaviorSubject vs ReplaySubject؟</h3>
+<h3 id="sec-494">Q194 — Subject vs BehaviorSubject vs ReplaySubject؟</h3>
 <ul>
 <li>الـ <strong>Subject</strong> بيبث للمشتركين الحاليين بس. الـ <strong>BehaviorSubject</strong> بيحتفظ بآخر قيمة (محتاج قيمة ابتدائية) والمشترك الجديد ياخدها فورًا — مناسب للـ state.</li>
 <li>الـ <strong>ReplaySubject(n)</strong> بيعيد آخر n قيم. والـ <strong>AsyncSubject</strong> بيبعت آخر قيمة عند الـ complete.</li>
 </ul>
-<h3 id="sec-492">Q195 — Template-driven vs Reactive forms؟</h3>
+<h3 id="sec-495">Q195 — Template-driven vs Reactive forms؟</h3>
 <ul>
 <li><strong>Template-driven</strong>: بسيط، الـ logic في الـ HTML (<code>ngModel</code>). <strong>Reactive</strong>: الـ form model في الـ TypeScript (<code>FormGroup</code>/<code>FormControl</code>) — أنسب للـ complex forms والـ dynamic validation والـ testing.</li>
 <li><strong>Nuance:</strong> فيه <strong>typed forms</strong> من Angular 14.</li>
 </ul>
-<h3 id="sec-493">Q196 — إزاي الـ routing والـ guards والـ resolvers والـ lazy loading بيشتغلوا؟</h3>
+<h3 id="sec-496">Q196 — إزاي الـ routing والـ guards والـ resolvers والـ lazy loading بيشتغلوا؟</h3>
 <ul>
 <li>الـ <strong>Router</strong> بيربط الـ URL بـ component. الـ <strong>Guards</strong> (<code>CanActivate</code>, <code>CanMatch</code>, <code>CanDeactivate</code>) — دلوقتي <strong>functional guards</strong> — بتقرر الدخول قبل ما الـ route تتفعل.</li>
 <li>الـ <strong>Resolvers</strong> بتجيب الـ data قبل ما الـ route تتفعل. والـ <strong>Lazy loading</strong> (<code>loadComponent</code> / <code>loadChildren</code>) بيحمّل الـ bundle وقت الحاجة فيقلل الـ initial load.</li>
 </ul>
-<h3 id="sec-494">Q197 — إزاي تتعامل مع الـ HTTP والـ interceptors والـ authentication في Angular؟</h3>
+<h3 id="sec-497">Q197 — إزاي تتعامل مع الـ HTTP والـ interceptors والـ authentication في Angular؟</h3>
 <ul>
 <li>الـ <strong>HttpClient</strong> بيرجع Observables، والـ <strong>interceptor</strong> (functional <code>HttpInterceptorFn</code>) بيضيف الـ <code>Authorization: Bearer</code> header ويعالج الأخطاء (401 → refresh token / redirect to login) والـ loading spinners والـ retry.</li>
 <li><strong>أمن التوكن:</strong> الـ <strong>HttpOnly cookie</strong> بيقلل خطر الـ XSS، وتجنب الـ <code>localStorage</code> للـ tokens الحساسة. الـ Login بـ <strong>OIDC (Authorization Code + PKCE)</strong> عن طريق مكتبة زي <code>angular-auth-oidc-client</code> أو MSAL.</li>
@@ -8522,28 +8561,28 @@ User
 <span class="c1">// app.config.ts: provideHttpClient(withInterceptors([authInterceptor]))</span>
 </code></pre></div></figure>
 
-<h3 id="sec-495">Q198 — إزاي تحسّن أداء Angular؟</h3>
+<h3 id="sec-498">Q198 — إزاي تحسّن أداء Angular؟</h3>
 <ul>
 <li><strong>OnPush</strong> + <strong>Signals</strong> + <strong>lazy loading</strong> + <code>@defer</code> blocks + <code>@for</code> مع <code>trackBy</code> / <code>track</code>، وتجنب الـ function calls في الـ template (استخدم <code>computed</code> / pure pipes).</li>
 <li>كمان: <strong>virtual scrolling</strong> (<code>cdk-virtual-scroll</code>)، <strong>production build</strong> (AOT + tree shaking)، <strong>NgOptimizedImage</strong>، <strong>SSR/hydration</strong>، و <strong>bundle analysis</strong> (<code>source-map-explorer</code>).</li>
 </ul>
-<h3 id="sec-496">Q199 — إيه الـ new control flow (<code>@if</code>, <code>@for</code>) والـ standalone؟</h3>
+<h3 id="sec-499">Q199 — إيه الـ new control flow (<code>@if</code>, <code>@for</code>) والـ standalone؟</h3>
 <ul>
 <li>من <strong>Angular 17</strong> فيه <strong>built-in control flow</strong> (<code>@if</code>, <code>@for</code>, <code>@switch</code>) بدل <code>*ngIf</code> / <code>*ngFor</code> — أسرع وأقل boilerplate — و <code>@defer</code> للـ lazy rendering.</li>
 <li>كمان: دالة <code>inject()</code> بدل الـ constructor injection، و <strong>signal-based APIs</strong>: <code>input()</code> / <code>output()</code> / <code>model()</code>.</li>
 </ul>
-<h3 id="sec-497">Q200 — إزاي تأمّن تطبيق Angular (XSS, CSRF)؟</h3>
+<h3 id="sec-500">Q200 — إزاي تأمّن تطبيق Angular (XSS, CSRF)؟</h3>
 <ul>
 <li>الـ Angular بيعمل <strong>sanitization تلقائي</strong> للـ template bindings — ماتستخدمش <code>bypassSecurityTrust*</code> إلا للضرورة — ومعاه <strong>CSP headers</strong> و <strong>HttpOnly cookies</strong>.</li>
 <li>الـ <strong>CSRF</strong>: الـ Angular بيدعم الـ <strong>XSRF-TOKEN cookie pattern</strong>.</li>
 <li><strong>أهم trap في السؤال ده:</strong> الـ authorization الحقيقي <strong>دايمًا على الـ server</strong> — الـ guards في الـ client للـ UX بس.</li>
 </ul>
-<h3 id="sec-498">Q201 — إزاي تختبر Angular؟</h3>
+<h3 id="sec-501">Q201 — إزاي تختبر Angular؟</h3>
 <ul>
 <li><strong>Unit tests</strong> بـ Jasmine/Karma (أو Jest) مع الـ <strong>TestBed</strong>، و <strong>mock</strong> للـ services، والـ <strong>HttpTestingController</strong> للـ HTTP.</li>
 <li><strong>E2E</strong> بـ Cypress / Playwright. <strong>القاعدة:</strong> اختبر المنطق في الـ services، وخلي الـ components رفيعة.</li>
 </ul>
-<h3 id="sec-499">Q203 — NgRx vs Signals Store vs services: تختار إزاي؟</h3>
+<h3 id="sec-502">Q203 — NgRx vs Signals Store vs services: تختار إزاي؟</h3>
 <ul>
 <li><strong>Component state:</strong> <code>signal()</code> / <code>computed()</code> جوه الـ component — كفاية لأغلب الحالات.</li>
 <li><strong>Service-based:</strong> service فيه signals أو BehaviorSubject للـ state المشترك بين components قليلة — بسيط وبدون boilerplate.</li>
@@ -8552,7 +8591,7 @@ User
 <li><strong>القاعدة:</strong> ابدأ بأبسط حل، وكبّر لما الـ state يتشارك بين أجزاء كتير أو تحتاج audit/undo أو الفريق كبير. وبيانات الـ API (server state) غالبًا تتحط في <strong>cache layer</strong> بدل ما تتخزن في store.</li>
 <li><strong>جملة للإنترفيو (من المصدر):</strong> "ما بحطش NgRx من أول يوم — signals و services للـ state البسيط، Signals Store لما يكبر، و NgRx الكامل للتطبيقات الكبيرة اللي محتاجة traceability."</li>
 </ul>
-<h3 id="sec-500">Q204 — الـ components بتشارك الـ data إزاي في Angular (Input/Output, services, signals, router, state)؟</h3>
+<h3 id="sec-503">Q204 — الـ components بتشارك الـ data إزاي في Angular (Input/Output, services, signals, router, state)؟</h3>
 <ul>
 <li><strong>Parent ← Child:</strong> <code>@Input()</code> أو <code>input()</code> (signal inputs). <strong>Child → Parent:</strong> <code>@Output()</code> مع <code>EventEmitter</code> أو <code>output()</code>.</li>
 <li><strong>Siblings / مكونات بعيدة:</strong> <strong>shared service</strong> فيه signal أو BehaviorSubject. <strong>Router:</strong> route params / query params / state للتنقل.</li>
@@ -8569,7 +8608,7 @@ User
 <span class="p">}</span>
 </code></pre></div></figure>
 
-<h3 id="sec-501">Q205 — إيه الـ RxJS <code>pipe()</code> وأكتر الـ operators استخدامًا (<code>map</code>, <code>filter</code>, <code>switchMap</code>, <code>debounceTime</code>, <code>catchError</code>, <code>takeUntil</code>)؟</h3>
+<h3 id="sec-504">Q205 — إيه الـ RxJS <code>pipe()</code> وأكتر الـ operators استخدامًا (<code>map</code>, <code>filter</code>, <code>switchMap</code>, <code>debounceTime</code>, <code>catchError</code>, <code>takeUntil</code>)؟</h3>
 <ul>
 <li>الـ <strong>Observable = stream</strong> من القيم عبر الوقت، <strong>lazy</strong> (مفيش حاجة بتحصل قبل الـ subscribe)، و <code>pipe()</code> بيركّب الـ operators اللي بتحوّل الـ stream من غير ما تعدّل المصدر.</li>
 <li><code>map</code>: تحوّل كل قيمة. <code>filter</code>: تفلتر. <code>debounceTime(300)</code> + <code>distinctUntilChanged</code>: للـ search box. <code>switchMap</code>: يلغي الـ request القديم لما ييجي جديد (البحث). <code>mergeMap</code>: بالتوازي. <code>concatMap</code>: بالترتيب. <code>exhaustMap</code>: يتجاهل الجديد لحد ما الحالي يخلص (زر submit). <code>catchError</code>: معالجة الأخطاء. <code>takeUntil</code> / <code>takeUntilDestroyed</code>: الـ unsubscribe عند الـ destroy.</li>
@@ -8583,7 +8622,7 @@ User
 <span class="c1">// template: @for (r of results$ | async; track r.id) { ... }</span>
 </code></pre></div></figure>
 
-<h3 id="sec-502">Q206 — إزاي تعمل الـ localization / i18n في Angular (built-in i18n, ngx-translate, RTL)؟</h3>
+<h3 id="sec-505">Q206 — إزاي تعمل الـ localization / i18n في Angular (built-in i18n, ngx-translate, RTL)؟</h3>
 <ul>
 <li><strong>Angular built-in i18n:</strong> بتعلّم النصوص بـ <code>i18n</code> attribute، و <code>ng extract-i18n</code> بيطلّع ملف <strong>XLIFF</strong>، وبيتبني نسخة لكل لغة (build منفصل) — أسرع ومناسب للـ SEO، بس لازم <strong>redeploy</strong> لتغيير اللغة.</li>
 <li><strong>ngx-translate / Transloco:</strong> ملفات <strong>JSON</strong>، وتغيير اللغة وقت التشغيل من غير rebuild — مرن أكتر وأشهر في التطبيقات الديناميكية.</li>
@@ -8602,7 +8641,7 @@ User
 <li><strong>جملة للإنترفيو (من المصدر):</strong> لو محتاج تبديل لغة وقت التشغيل بستخدم ngx-translate أو Transloco، ولو الأداء والـ SEO أهم بستخدم الـ built-in i18n — وبفكر في الـ RTL من أول يوم بالـ logical CSS.</li>
 </ul>
 <hr />
-<h1 id="sec-503">الخلاصة: الصورة الكاملة في دماغك</h1>
+<h1 id="sec-506">الخلاصة: الصورة الكاملة في دماغك</h1>
 <figure class="codeblock"><div class="code-head"><span class="dot3 r"></span><span class="dot3 y"></span><span class="dot3 g"></span><span class="code-tab">code</span><span class="code-lang">text</span><button class="copy-btn" type="button">نسخ</button></div><div class="highlight"><pre><span></span><code>Client (Web / Mobile)
         │  HTTP + JSON + JWT
         ▼
